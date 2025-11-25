@@ -1,0 +1,125 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Name -->
+    <string name="app_name">DeepReads</string>
+
+    <!-- Common -->
+    <string name="back">Back</string>
+    <string name="home">Home</string>
+    <string name="continue_button">Continue</string>
+    <string name="start">Start</string>
+    <string name="finish">Finish</string>
+    <string name="pause">Pause</string>
+    <string name="resume">Resume</string>
+
+    <!-- Onboarding -->
+    <string name="welcome_title">Welcome to DeepReads</string>
+    <string name="welcome_subtitle">Train your mind to read faster</string>
+    <string name="level_title">Initial speed test</string>
+    <string name="level_subtitle">Read a paragraph to measure your current reading speed</string>
+    <string name="level_help_title">This will help us:</string>
+    <string name="level_help_1">• Know your current reading level</string>
+    <string name="level_help_2">• Personalize your experience</string>
+    <string name="level_help_3">• Track your progress</string>
+    <string name="start_test">Start test</string>
+
+    <!-- Home -->
+    <string name="speed_test">Speed Test</string>
+    <string name="speed_test_desc">Assess your current reading speed. Read a text while we measure how many words you read per minute (WPM). Ideal for knowing your level and tracking your progress.</string>
+    <string name="speed_test_short">Measure your reading speed</string>
+    <string name="word_blocks">Word Blocks</string>
+    <string name="word_blocks_desc">Improve your reading speed by training with grouped words. Words appear in sequential blocks, helping you process more information at a glance.</string>
+    <string name="word_blocks_short">Train with word groups</string>
+    <string name="guided_reading_desc">Read complete texts with visual guidance. Words are progressively highlighted to train your focus and reduce subvocalization, increasing your natural reading speed.</string>
+    <string name="guided_reading_short">Read with visual guidance</string>
+
+    <!-- Speed Test -->
+    <string name="speed">Speed</string>
+    <string name="speed_config_subtitle">Configure your session</string>
+    <string name="words_per_minute">words per minute</string>
+    <string name="minutes_duration">minutes duration</string>
+    <string name="speed_config_title">Configure Test</string>
+    <string name="target_wpm">Target speed (WPM)</string>
+    <string name="session_duration">Duration (minutes)</string>
+    <string name="speed_session">Speed Session</string>
+    <string name="speed_session_title">Speed Test</string>
+    <string name="speed_results_title">Completed</string>
+    <string name="first_test_subtitle">Initial test completed</string>
+    <string name="speed_session_subtitle">Speed session</string>
+    <string name="words_read">Words read</string>
+    <string name="time_spent">Time</string>
+    <string name="average_speed">Average speed</string>
+    <string name="wpm_unit">WPM</string>
+    <string name="close">Close</string>
+    <string name="elapsed_time">Time: %s</string>
+    <string name="remaining_time">Remaining: %s</string>
+    <string name="paused">PAUSED</string>
+    <string name="session_paused">Session paused</string>
+    <string name="read_at_your_pace">Read at your own pace</string>
+    <string name="finish_session">Finish Session</string>
+
+    <!-- Training -->
+    <string name="blocks">Blocks</string>
+    <string name="training_config_subtitle">Configure your session</string>
+    <string name="words_per_block_label">words per block</string>
+    <string name="milliseconds_per_block">milliseconds per block</string>
+    <string name="training_config_title">Configure Training</string>
+    <string name="words_per_block">Words per block</string>
+    <string name="display_speed">Display speed (ms)</string>
+    <string name="training_session_title">Training</string>
+    <string name="training_session_subtitle">Training session</string>
+    <string name="training_results_title">Result</string>
+    <string name="accuracy">Accuracy</string>
+    <string name="get_ready">Get Ready</string>
+    <string name="paused_label">Paused</string>
+
+    <!-- Guided Reading -->
+    <string name="guided_reading">Guided Reading</string>
+    <string name="guided_config_subtitle">Configure your session</string>
+    <string name="guided_config_title">Configure Guided Reading</string>
+    <string name="guided_session_title">Guided Reading</string>
+
+    <!-- Stats -->
+    <string name="stats_title">Statistics</string>
+    <string name="your_progress">Your progress</string>
+    <string name="current_level">Current level</string>
+    <string name="general_stats">General Statistics</string>
+    <string name="tests_completed">Tests completed</string>
+    <string name="total_words_read">Words read</string>
+    <string name="total_time">Total time</string>
+    <string name="reading_speed_stats">Reading Speed</string>
+    <string name="average_wpm">Average WPM</string>
+    <string name="best_wpm">Best WPM</string>
+    <string name="improvement">Improvement</string>
+    <string name="no_stats_yet">No stats yet</string>
+    <string name="complete_first_test">Complete your first speed test</string>
+
+    <!-- Settings -->
+    <string name="settings_title">Settings</string>
+    <string name="preferences">Preferences</string>
+    <string name="general">General</string>
+    <string name="notifications">Notifications</string>
+    <string name="notifications_desc">Receive practice reminders</string>
+    <string name="sound">Sound</string>
+    <string name="sound_desc">Sound effects in the app</string>
+    <string name="dark_mode">Dark mode</string>
+    <string name="dark_mode_desc">Enable dark theme</string>
+    <string name="language">Language</string>
+    <string name="language_desc">Change app language</string>
+    <string name="development">Development</string>
+    <string name="development_desc">Options for testing and development</string>
+    <string name="reset_onboarding">Reset onboarding</string>
+    <string name="about">About</string>
+    <string name="app_version">DeepReads v1.0</string>
+    <string name="app_tagline">Train your mind to read faster</string>
+
+    <!-- Reading Levels -->
+    <string name="level_beginner">Beginner</string>
+    <string name="level_beginner_desc">0-200 WPM</string>
+    <string name="level_intermediate">Intermediate</string>
+    <string name="level_intermediate_desc">201-300 WPM</string>
+    <string name="level_advanced">Advanced</string>
+    <string name="level_advanced_desc">301-450 WPM</string>
+    <string name="level_expert">Expert</string>
+    <string name="level_expert_desc">451+ WPM</string>
+</resources>

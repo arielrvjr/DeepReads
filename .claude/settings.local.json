@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir:*)",
+      "Bash(.gradlew.bat build:*)",
+      "Bash(./gradlew build:*)",
+      "Bash(dir /s /b c:UsersArielAndroidStudioProjectsDeepReadscomposeAppsrccommonMainkotlincomarielrjvrdeepreads*.kt 2)",
+      "Bash(nul)",
+      "Bash(findstr:*)",
+      "Bash(git init:*)",
+      "Bash(gh auth:*)",
+      "Bash(git add:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}
